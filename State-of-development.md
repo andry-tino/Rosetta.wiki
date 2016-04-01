@@ -34,19 +34,15 @@ With the following subfeatures:
 | C# language feature       | Implemented? | Rank |
 | ------------------------- |:------------:| ----:|
 | If statement              | Yes          |  100 |
-| For statement             | No           |   12 |
-| While statement           | No           |    1 |
-| Do while statement        | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Method invocation         | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
-| Variable declaration      | No           |    1 |
+| For statement             | No           |   60 |
+| While statement           | No           |   40 |
+| Do while statement        | No           |   40 |
+| Variable declaration      | Yes          |  100 |
+| Method invocation         | Yes          |   80 |
+| Return statement          | Yes          |   80 |
+| Throw statement           | Yes          |   40 |
+| Try catch statement       | No           |   40 |
+| Using statement           | No           |   10 |
 
 ### Expressions
 
