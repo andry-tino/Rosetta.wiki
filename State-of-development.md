@@ -35,8 +35,8 @@ With the following subfeatures:
 
 | C# language feature                       | Implemented? | Rank |
 | ----------------------------------------- |:------------:| ----:|
-| Break statement                           | No           |  100 |
-| Checked statement                         | No           |   60 |
+| Break statement                           | No           |   80 |
+| Checked statement                         | Out of scope |      |
 | Continue statement                        | Yes          |   40 |
 | Do statement                              | No           |   40 |
 | Empty statement                           | No           |  100 |
@@ -44,60 +44,60 @@ With the following subfeatures:
 | Fixed statement                           | No           |   80 |
 | For each statement                        | No           |   40 |
 | For statement                             | No           |   40 |
-| Global statement                          | Out of scope |   10 |
-| Goto statement                            | Out of scope |   40 |
+| Global statement                          | Out of scope |      |
+| Goto statement                            | Out of scope |      |
 | Labeled statement                         | No           |   10 |
 | Local declaration statement               | Yes          |   10 |
-| Lock statement                            | Out of scope |    5 |
+| Lock statement                            | Out of scope |      |
 | Return statement                          | Yes          |    5 |
 | Switch statement                          | No           |    5 |
 | Throw statement                           | Yes          |    5 |
 | Try statement                             | No           |    5 |
-| Unsafe statement                          | Out of scope |    5 |
+| Unsafe statement                          | Out of scope |      |
 | Using statement                           | No           |    5 |
 | While statement                           | No           |    5 |
-| Yield statement                           | Out of scope |    5 |
+| Yield statement                           | Out of scope |      |
 
 ### Expressions
 
 | C# language feature                         | Implemented? | Rank |
 | ------------------------------------------- |:------------:| ----:|
-| Anonymous function expression               | Out of scope |  100 |
-| Anonymous method expression                 | Out of scope |   12 |
-| Anonymous object creation expression        | Out of scope |    1 |
+| Anonymous function expression               | Out of scope |      |
+| Anonymous method expression                 | Out of scope |      |
+| Anonymous object creation expression        | Out of scope |      |
 | Array creation expression                   | No           |    1 |
-| Arrow expression clause                     | Out of scope |    1 |
+| Arrow expression clause                     | Out of scope |      |
 | Assignment expression                       | Yes          |    1 |
-| Await expression                            | Out of scope |    1 |
+| Await expression                            | Out of scope |      |
 | Base expression                             | Yes          |    1 |
 | Binary expression                           | Yes          |    1 |
-| Checked expression                          | Out of scope |    1 |
+| Checked expression                          | Out of scope |      |
 | Conditional access expression               | No           |    1 |
 | Conditional expression                      | No           |    1 |
-| Default expression                          | Out of scope |    1 |
+| Default expression                          | Out of scope |      |
 | Element access expression                   | No           |    1 |
 | Element binding expression                  | No           |    1 |
 | Implicit array creation expression          | No           |    1 |
 | Initializer expression                      | No           |    1 |
 | Instance expression                         | No           |    1 |
-| Interpolated string expression              | Out of scope |    1 |
+| Interpolated string expression              | Out of scope |      |
 | Invocation expression                       | Yes          |    1 |
-| Lambda expression                           | Out of scope |    1 |
+| Lambda expression                           | Out of scope |      |
 | Literal expression                          | Yes          |    1 |
-| Make ref expression                         | Out of scope |    1 |
+| Make ref expression                         | Out of scope |      |
 | Member access expression                    | No           |    1 |
 | Member binding expression                   | No           |    1 |
 | Object creation expression                  | No           |    1 |
 | Omitted array size expression               | No           |    1 |
-| Parenthesized expression                    | Out of scope |    1 |
-| Parenthesized lambda expression             | Out of scope |    1 |
+| Parenthesized expression                    | Out of scope |      |
+| Parenthesized lambda expression             | Out of scope |      |
 | Postfix unary expression                    | Yes          |    1 |
-| Query expression                            | Out of scope |    1 |
-| Ref type expression                         | Out of scope |    1 |
-| Ref value expression                        | Out of scope |    1 |
-| Simple lambda expression                    | Out of scope |    1 |
+| Query expression                            | Out of scope |      |
+| Ref type expression                         | Out of scope |      |
+| Ref value expression                        | Out of scope |      |
+| Simple lambda expression                    | Out of scope |      |
 | Sizeof expression                           | No           |    1 |
-| Stack allocation array creation expression  | Out of scope |    1 |
+| Stack allocation array creation expression  | Out of scope |      |
 | This expression                             | Yes          |    1 |
 | Typeof expression                           | No           |    1 |
 
