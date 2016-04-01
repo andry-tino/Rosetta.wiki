@@ -35,27 +35,27 @@ With the following subfeatures:
 
 | C# language feature                       | Implemented? | Rank |
 | ----------------------------------------- |:------------:| ----:|
-| Break statement                           | No           |   80 |
+| Break statement                           | No           |   50 |
 | Checked statement                         | Out of scope |      |
-| Continue statement                        | Yes          |   40 |
+| Continue statement                        | Yes          |   50 |
 | Do statement                              | No           |   40 |
-| Empty statement                           | No           |  100 |
-| Expression statement                      | Yes          |   80 |
-| Fixed statement                           | No           |   80 |
-| For each statement                        | No           |   40 |
-| For statement                             | No           |   40 |
+| Empty statement                           | No           |   40 |
+| Expression statement                      | Yes          |  100 |
+| Fixed statement                           | No           |   40 |
+| For each statement                        | No           |   50 |
+| For statement                             | No           |   70 |
 | Global statement                          | Out of scope |      |
 | Goto statement                            | Out of scope |      |
 | Labeled statement                         | No           |   10 |
-| Local declaration statement               | Yes          |   10 |
+| Local declaration statement               | Yes          |   80 |
 | Lock statement                            | Out of scope |      |
-| Return statement                          | Yes          |    5 |
-| Switch statement                          | No           |    5 |
-| Throw statement                           | Yes          |    5 |
-| Try statement                             | No           |    5 |
+| Return statement                          | Yes          |  100 |
+| Switch statement                          | No           |   20 |
+| Throw statement                           | Yes          |   30 |
+| Try statement                             | No           |   30 |
 | Unsafe statement                          | Out of scope |      |
-| Using statement                           | No           |    5 |
-| While statement                           | No           |    5 |
+| Using statement                           | No           |   30 |
+| While statement                           | No           |   50 |
 | Yield statement                           | Out of scope |      |
 
 ### Expressions
@@ -65,41 +65,42 @@ With the following subfeatures:
 | Anonymous function expression               | Out of scope |      |
 | Anonymous method expression                 | Out of scope |      |
 | Anonymous object creation expression        | Out of scope |      |
-| Array creation expression                   | No           |    1 |
+| Array creation expression                   | No           |    5 |
 | Arrow expression clause                     | Out of scope |      |
-| Assignment expression                       | Yes          |    1 |
+| Assignment expression                       | Yes          |  100 |
 | Await expression                            | Out of scope |      |
-| Base expression                             | Yes          |    1 |
-| Binary expression                           | Yes          |    1 |
+| Base expression                             | Yes          |  100 |
+| Binary expression                           | Yes          |  100 |
 | Checked expression                          | Out of scope |      |
-| Conditional access expression               | No           |    1 |
-| Conditional expression                      | No           |    1 |
+| Conditional access expression               | No           |   40 |
+| Conditional expression                      | No           |   40 |
 | Default expression                          | Out of scope |      |
-| Element access expression                   | No           |    1 |
-| Element binding expression                  | No           |    1 |
-| Implicit array creation expression          | No           |    1 |
-| Initializer expression                      | No           |    1 |
-| Instance expression                         | No           |    1 |
+| Element access expression                   | No           |   50 |
+| Element binding expression                  | No           |   20 |
+| Implicit array creation expression          | No           |   30 |
+| Initializer expression                      | No           |   20 |
+| Instance expression                         | No           |   50 |
 | Interpolated string expression              | Out of scope |      |
-| Invocation expression                       | Yes          |    1 |
+| Invocation expression                       | Yes          |   80 |
 | Lambda expression                           | Out of scope |      |
-| Literal expression                          | Yes          |    1 |
+| Literal expression                          | Yes          |   70 |
 | Make ref expression                         | Out of scope |      |
-| Member access expression                    | No           |    1 |
-| Member binding expression                   | No           |    1 |
-| Object creation expression                  | No           |    1 |
-| Omitted array size expression               | No           |    1 |
+| Member access expression                    | No           |   60 |
+| Member binding expression                   | No           |   40 |
+| Object creation expression                  | No           |   80 |
+| Omitted array size expression               | No           |   40 |
 | Parenthesized expression                    | Out of scope |      |
 | Parenthesized lambda expression             | Out of scope |      |
-| Postfix unary expression                    | Yes          |    1 |
+| Postfix unary expression                    | Yes          |   80 |
+| Prefix unary expression                     | Yes          |   80 |
 | Query expression                            | Out of scope |      |
 | Ref type expression                         | Out of scope |      |
 | Ref value expression                        | Out of scope |      |
 | Simple lambda expression                    | Out of scope |      |
-| Sizeof expression                           | No           |    1 |
+| Sizeof expression                           | No           |    5 |
 | Stack allocation array creation expression  | Out of scope |      |
-| This expression                             | Yes          |    1 |
-| Typeof expression                           | No           |    1 |
+| This expression                             | Yes          |   80 |
+| Typeof expression                           | No           |    5 |
 
 ### Miscellaneous
 
