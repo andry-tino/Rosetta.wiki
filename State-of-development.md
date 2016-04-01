@@ -3,7 +3,7 @@ This page illustrates the current state of art of Rosetta with respect to the fe
 # Features
 Rosetta implements different features which can be divided into categories:
 
-- [Syntax constructs translation](#translating-C-language-syntax-nodes)
+- [Syntax constructs translation](#translating-c-language-syntax-nodes)
 - Files and projects handling
 - .NET native types handling
 - ScriptSharp
