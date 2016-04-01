@@ -11,6 +11,16 @@ Rosetta implements different features which can be divided into categories:
 ## Translating C# language syntax nodes
 Rosetta has the ability to translate C# language constructs into corresponding/alternative TypeScript ones.
 
+### Type declarations
+
+| C# language feature       | Implemented? | Rank |
+| ------------------------- |:------------:| ----:|
+| Class declaration         | Yes          |  100 |
+| Interface declaration     | Yes          |  100 |
+| Enum declaration          | No           |   80 |
+| Struct declaration        | No           |   10 |
+| Delegate declaration      | No           |   10 |
+
 ### Statements
 
 | C# language feature       | Implemented? | Rank |
@@ -26,3 +36,10 @@ Rosetta has the ability to translate C# language constructs into corresponding/a
 | If statement              | Yes          |  100 |
 | For statement             | No           |   12 |
 | While statement           | No           |    1 |
+
+### Miscellaneous
+
+| C# language feature       | Implemented? | Rank |
+| ------------------------- |:------------:| ----:|
+| Lambda expressions        | Yes          |  100 |
+| LINQ                      | No           |   12 |
