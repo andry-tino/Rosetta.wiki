@@ -42,7 +42,13 @@ With the following subfeatures:
 | Return statement          | Yes          |   80 |
 | Throw statement           | Yes          |   40 |
 | Try catch statement       | No           |   40 |
-| Using statement           | No           |   10 |
+| Break/continue statements | Yes          |   10 |
+| ForEach statement         | No           |   40 |
+| Switch statement          | No           |   10 |
+| Labeled statement         | No           |   10 |
+| Unsafe statement          | No           |    5 |
+| Lock statement            | No           |    5 |
+| Yield statements          | No           |    5 |
 
 ### Expressions
 
@@ -50,6 +56,29 @@ With the following subfeatures:
 | ------------------------- |:------------:| ----:|
 | If statement              | Yes          |  100 |
 | For statement             | No           |   12 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
+| While statement           | No           |    1 |
 | While statement           | No           |    1 |
 
 ### Miscellaneous
