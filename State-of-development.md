@@ -21,6 +21,14 @@ Rosetta has the ability to translate C# language constructs into corresponding/a
 | Struct declaration        | No           |   10 |
 | Delegate declaration      | No           |   10 |
 
+With the following subfeatures:
+
+| C# language feature       | Implemented? | Rank |
+| ------------------------- |:------------:| ----:|
+| Subclassing               | Yes          |  100 |
+| Interface implementation  | Yes          |  100 |
+| Interface extension       | No           |   80 |
+
 ### Statements
 
 | C# language feature       | Implemented? | Rank |
@@ -28,6 +36,17 @@ Rosetta has the ability to translate C# language constructs into corresponding/a
 | If statement              | Yes          |  100 |
 | For statement             | No           |   12 |
 | While statement           | No           |    1 |
+| Do while statement        | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Method invocation         | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
+| Variable declaration      | No           |    1 |
 
 ### Expressions
 
