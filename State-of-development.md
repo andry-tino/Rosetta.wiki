@@ -33,24 +33,30 @@ With the following subfeatures:
 
 ### Statements
 
-| C# language feature       | Implemented? | Rank |
-| ------------------------- |:------------:| ----:|
-| If statement              | Yes          |  100 |
-| For statement             | No           |   60 |
-| While statement           | No           |   40 |
-| Do while statement        | No           |   40 |
-| Variable declaration      | Yes          |  100 |
-| Method invocation         | Yes          |   80 |
-| Return statement          | Yes          |   80 |
-| Throw statement           | Yes          |   40 |
-| Try catch statement       | No           |   40 |
-| Break/continue statements | Yes          |   10 |
-| ForEach statement         | No           |   40 |
-| Switch statement          | No           |   10 |
-| Labeled statement         | No           |   10 |
-| Unsafe statement          | No           |    5 |
-| Lock statement            | No           |    5 |
-| Yield statements          | No           |    5 |
+| C# language feature                       | Implemented? | Rank |
+| ----------------------------------------- |:------------:| ----:|
+| Break statement                           | No           |  100 |
+| Checked statement                         | No           |   60 |
+| Continue statement                        | Yes          |   40 |
+| Do statement                              | No           |   40 |
+| Empty statement                           | No           |  100 |
+| Expression statement                      | Yes          |   80 |
+| Fixed statement                           | No           |   80 |
+| For each statement                        | No           |   40 |
+| For statement                             | No           |   40 |
+| Global statement                          | Out of scope |   10 |
+| Goto statement                            | Out of scope |   40 |
+| Labeled statement                         | No           |   10 |
+| Local declaration statement               | Yes          |   10 |
+| Lock statement                            | Out of scope |    5 |
+| Return statement                          | Yes          |    5 |
+| Switch statement                          | No           |    5 |
+| Throw statement                           | Yes          |    5 |
+| Try statement                             | No           |    5 |
+| Unsafe statement                          | Out of scope |    5 |
+| Using statement                           | No           |    5 |
+| While statement                           | No           |    5 |
+| Yield statement                           | Out of scope |    5 |
 
 ### Expressions
 
