@@ -52,34 +52,47 @@ With the following subfeatures:
 
 ### Expressions
 
-| C# language feature       | Implemented? | Rank |
-| ------------------------- |:------------:| ----:|
-| If statement              | Yes          |  100 |
-| For statement             | No           |   12 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
-| While statement           | No           |    1 |
+| C# language feature                         | Implemented? | Rank |
+| ------------------------------------------- |:------------:| ----:|
+| Anonymous function expression               | Yes          |  100 |
+| Anonymous method expression                 | No           |   12 |
+| Anonymous object creation expression        | No           |    1 |
+| Array creation expression                   | No           |    1 |
+| Arrow expression clause                     | No           |    1 |
+| Assignment expression                       | No           |    1 |
+| Await expression                            | No           |    1 |
+| Base expression                             | No           |    1 |
+| Binary expression                           | No           |    1 |
+| Binary expression                           | No           |    1 |
+| Checked expression                          | No           |    1 |
+| Conditional access expression               | No           |    1 |
+| Conditional expression                      | No           |    1 |
+| Default expression                          | No           |    1 |
+| Element access expression                   | No           |    1 |
+| Element binding expression                  | No           |    1 |
+| Implicit array creation expression          | No           |    1 |
+| Initializer expression                      | No           |    1 |
+| Instance expression                         | No           |    1 |
+| Interpolated string expression              | No           |    1 |
+| Invocation expression                       | No           |    1 |
+| Lambda expression                           | No           |    1 |
+| Literal expression                          | No           |    1 |
+| Make ref expression                         | No           |    1 |
+| Member access expression                    | No           |    1 |
+| Member binding expression                   | No           |    1 |
+| Object creation expression                  | No           |    1 |
+| Omitted array size expression               | No           |    1 |
+| Parenthesized expression                    | No           |    1 |
+| Parenthesized lambda expression             | No           |    1 |
+| Postfix unary expression                    | No           |    1 |
+| Query expression                            | No           |    1 |
+| Ref type expression                         | No           |    1 |
+| Ref value expression                        | No           |    1 |
+| Simple lambda expression                    | No           |    1 |
+| Sizeof expression                           | No           |    1 |
+| Stack allocation array creation expression  | No           |    1 |
+| This expression                             | No           |    1 |
+| Typeof expression                           | No           |    1 |
 
 ### Miscellaneous
 
