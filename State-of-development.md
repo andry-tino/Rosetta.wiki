@@ -106,5 +106,5 @@ With the following subfeatures:
 
 | C# language feature       | Implemented? | Rank |
 | ------------------------- |:------------:| ----:|
-| Lambda expressions        | Yes          |  100 |
-| LINQ                      | No           |   12 |
+| Lambda expressions        | No           |   10 |
+| LINQ                      | No           |   10 |
