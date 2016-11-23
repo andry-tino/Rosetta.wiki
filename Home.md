@@ -4,4 +4,4 @@ Welcome to the Rosetta wiki!
 Browser among the following content:
 
 - Roadmap
-- [[State of development|State of development]]
+- [[State of development|Rosetta - State of development]]
