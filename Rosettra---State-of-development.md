@@ -108,3 +108,16 @@ With the following subfeatures:
 | ------------------------- |:------------:| ----:|
 | Lambda expressions        | No           |   10 |
 | LINQ                      | No           |   10 |
+
+## Output generation
+The following features are supported:
+
+| C# language feature                     | Implemented? | Rank |
+| --------------------------------------- |:------------:| ----:|
+| Definition bundle generation            | No*          |  100 |
+| Single file definition generation       | No*          |  100 |
+| Multiple file definitions generation    | No*          |  100 |
+| MSBuild integration                     | No*          |  100 |
+| Definition generation from project file | Partly       |   40 |
+
+**Note** Entries marked as "No*" are not yet available, but the feature is actually implemented in the codebase. It means that the feature is very likely to be completed soon. 
