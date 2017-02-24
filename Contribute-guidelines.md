@@ -44,4 +44,9 @@ There is another thin layer in the stack actually:
 **Main flow** AST walkers are responsible for walking the tree. When a node of interest is inspected, then the walker will use a factory to generate the translation unit translating that node. The factory will take advantage of helpers to extract from the Roslyn syntax node all the necessary data to feed to the translation unit being created. 
 
 ## Translation units
-Translation units are Roslyn agnostic.
+Translation units are used to create the target syntax structure in TypeScript and are provided with parent/child capabilities towards other translation units in order to define a target AST. They also have the capabilities necessary to produce the output string flow representing the final TypeScript code.
+
+**Important** Translation units are Roslyn agnostic.
+
+## AST walkers
+They walk the Roslyn syntax tree in order to generate a corresponding tree of translation units which maps the C# syntax into a TypeScript one.
