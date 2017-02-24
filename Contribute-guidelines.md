@@ -28,15 +28,14 @@ There is another thin layer in the stack actually:
       +------+------+
              ^
              |
-+------------+-------------+
-|Translation unit factories|
-+------------+-------------+
++------------+-------------+    +-------+
+|Translation unit factories+---->Helpers|
++------------+-------------+    +-------+
              ^
              |
       +------+------+
       | AST Walking |
       +-------------+
-
 ```
 
 Namespace `Rosetta.AST.Factories` groups factory types which are responsible for implementing the strategies necessary to give proper inputs to translation units when walking C# ASTs.
