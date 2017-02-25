@@ -46,7 +46,7 @@ There is another thin layer in the stack actually:
 ### Translation flow
 The way translation is performed is depicted in the following sequence diagram:
 
-todo
+[[https://github.com/andry-tino/Rosetta/doc/TranslationFlow.png|alt=translation flow]]
 
 ## Translation units
 Translation units are used to create the target syntax structure in TypeScript and are provided with parent/child capabilities towards other translation units in order to define a target AST. They also have the capabilities necessary to produce the output string flow representing the final TypeScript code.
